@@ -6,8 +6,8 @@ import 'pack_page.dart';
 import 'packs.dart';
 import 'theme.dart';
 
-/// Set when building: flutter build apk --dart-define=BOT_USERNAME=your_bot
-const botUsername = String.fromEnvironment('BOT_USERNAME');
+/// For another bot, build with --dart-define=BOT_USERNAME=your_bot
+const botUsername = String.fromEnvironment('BOT_USERNAME', defaultValue: 'peelstickersbot');
 
 class HomePage extends StatelessWidget {
   const HomePage({super.key, required this.library, this.bot = botUsername});
