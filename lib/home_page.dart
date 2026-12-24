@@ -52,7 +52,7 @@ class HomePage extends StatelessWidget {
           null => const SizedBox.shrink(),
           [] => _Empty(onImport: library.pickFile, onOpenBot: bot.isEmpty ? null : () => _openBot(context)),
           _ => ListView.separated(
-            padding: EdgeInsets.fromLTRB(16, 8, 16, 24 + MediaQuery.paddingOf(context).bottom),
+            padding: EdgeInsets.fromLTRB(20, 8, 20, 24 + MediaQuery.paddingOf(context).bottom),
             itemCount: packs.length,
             separatorBuilder: (_, _) => const SizedBox(height: 12),
             itemBuilder: (context, i) => _PackCard(library: library, pack: packs[i]),
@@ -144,7 +144,7 @@ class _Empty extends StatelessWidget {
           child: ConstrainedBox(
             constraints: BoxConstraints(minHeight: space.maxHeight),
             child: Padding(
-              padding: const EdgeInsets.fromLTRB(24, 16, 24, 24),
+              padding: const EdgeInsets.fromLTRB(20, 16, 20, 20),
               child: Column(
                 mainAxisAlignment: MainAxisAlignment.spaceBetween,
                 crossAxisAlignment: CrossAxisAlignment.stretch,

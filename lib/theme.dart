@@ -24,6 +24,7 @@ ThemeData peelTheme(Brightness brightness) {
       foregroundColor: text,
       scrolledUnderElevation: 0,
       centerTitle: false,
+      titleSpacing: 20,
     ),
     textTheme: base.textTheme.copyWith(
       headlineLarge: base.textTheme.headlineLarge!.copyWith(fontWeight: FontWeight.w800, letterSpacing: -1),

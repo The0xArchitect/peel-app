@@ -131,7 +131,7 @@ class _PackPageState extends State<PackPage> {
               ),
             ),
             SliverPadding(
-              padding: const EdgeInsets.fromLTRB(16, 0, 16, 16),
+              padding: const EdgeInsets.fromLTRB(20, 0, 20, 16),
               sliver: DecoratedSliver(
                 decoration: BoxDecoration(
                   color: theme.colorScheme.surfaceContainer,
@@ -154,7 +154,7 @@ class _PackPageState extends State<PackPage> {
           ],
         ),
         bottomNavigationBar: SafeArea(
-          minimum: const EdgeInsets.fromLTRB(16, 8, 16, 16),
+          minimum: const EdgeInsets.fromLTRB(20, 8, 20, 16),
           child: pack.added
               ? OutlinedButton(onPressed: _adding ? null : () => _add(pack), child: const Text('Add again'))
               : FilledButton(onPressed: _adding ? null : () => _add(pack), child: const Text('Add to WhatsApp')),
