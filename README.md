@@ -5,14 +5,14 @@ Android app that adds sticker packs made by the [Peel bot](https://github.com/Th
 ## Install on your phone
 
 1. On the phone, turn on USB debugging (Settings > Developer options) and plug it in.
-2. Build and install, using your bot's username without the @:
+2. Build and install:
 
 ```sh
-flutter build apk --release --target-platform android-arm64 --dart-define=BOT_USERNAME=your_bot
+flutter build apk --release --target-platform android-arm64
 adb install -r build/app/outputs/flutter-apk/app-release.apk
 ```
 
-Without `BOT_USERNAME` everything works, but the *Open bot* button is hidden.
+*Open bot* opens [@peelstickersbot](https://t.me/peelstickersbot). If you run your own bot, add `--dart-define=BOT_USERNAME=your_bot`.
 
 Release builds are signed with this machine's debug key. That's fine for your own phone, not for a store.
 
