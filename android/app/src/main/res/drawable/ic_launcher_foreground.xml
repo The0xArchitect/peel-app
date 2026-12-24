@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- A round sticker with its lower right corner peeling up. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+    <path android:fillColor="#FFFFFF" android:pathData="M80,54 A26,26 0 1,0 54,80 Z"/>
+    <path android:fillColor="#17171C" android:pathData="M80,54 A26,26 0 0,0 54,80 Z"/>
+    <path android:fillColor="#17171C" android:pathData="M42,43 a3.6,3.6 0 1,0 0.01,0 Z M60,43 a3.6,3.6 0 1,0 0.01,0 Z"/>
+    <path android:strokeColor="#17171C" android:strokeWidth="3.6" android:strokeLineCap="round"
+        android:pathData="M39.5,58 C42.5,63 47,65 52,64.5"/>
+</vector>
