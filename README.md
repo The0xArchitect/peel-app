@@ -1,6 +1,6 @@
 # Peel app
 
-Android app that adds sticker packs made by the [Peel bot](../peel-bot) to WhatsApp.
+Android app that adds sticker packs made by the [Peel bot](https://github.com/The0xArchitect/peel-bot) to WhatsApp.
 
 ## Install on your phone
 

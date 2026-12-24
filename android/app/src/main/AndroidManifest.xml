@@ -37,6 +37,17 @@
                 <data android:mimeType="application/x-zip-compressed"/>
                 <data android:mimeType="application/x-wastickers"/>
             </intent-filter>
+            <!-- Telegram calls files it doesn't recognise plain text. Limited to Telegram,
+                 so that Peel isn't offered for every text file on the phone. -->
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:scheme="content"/>
+                <data android:host="org.telegram.messenger.provider"/>
+                <data android:host="org.telegram.messenger.web.provider"/>
+                <data android:host="org.telegram.messenger.beta.provider"/>
+                <data android:mimeType="text/plain"/>
+            </intent-filter>
             <intent-filter>
                 <action android:name="android.intent.action.SEND"/>
                 <category android:name="android.intent.category.DEFAULT"/>
